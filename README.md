@@ -10,7 +10,7 @@ A theme for [Orca](https://github.com/stablyai/orca) that looks like it shipped 
 - Every color comes from the macOS system palette.
 - Every text color meets WCAG AA contrast, 4.5:1 or more.
 
-Each theme covers the app, the editor and the terminal.
+Each theme covers the app, the chat, the editor and the terminal. In the chat, your messages sit in a system blue bubble.
 
 | Dark | Light |
 |---|---|
