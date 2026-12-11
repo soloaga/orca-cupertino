@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cupertino cover</title>
+<style>
+  /* Source of images/cover.png: 1600 x 1000. */
+  :root { --w: 1600px; --h: 1000px; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { background: #000; overflow: hidden; }
+  .stage { position: absolute; top: 0; left: 0; width: var(--w); height: var(--h); transform-origin: 0 0;
+           display: grid; grid-template-columns: 1fr 1fr; font-family: -apple-system, "SF Pro Display", system-ui, sans-serif; }
+  .half { position: relative; display: flex; flex-direction: column; justify-content: center; padding: 0 0 0 120px; }
+  .dark { background: #000; color: #fff; }
+  .light { background: #fff; color: #000; }
+  .word { font-size: 132px; font-weight: 600; letter-spacing: -0.045em; line-height: 1; }
+  .mode { margin-top: 28px; font-size: 30px; font-weight: 500; letter-spacing: -0.01em; }
+  .dark .mode { color: #0091ff; }
+  .light .mode { color: #0088ff; }
+  .dots { position: absolute; left: 0; right: 0; bottom: 110px; display: flex; justify-content: center; gap: 26px; }
+  .dot { width: 34px; height: 34px; border-radius: 50%; }
+  .seam { position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: rgba(128,128,128,.25); }
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="half dark"><div class="word">Cupertino</div><div class="mode">Dark · true black</div></div>
+  <div class="half light"><div class="word">Cupertino</div><div class="mode">Light · pure white</div></div>
+  <div class="seam"></div>
+  <div class="dots">
+    <span class="dot" style="background:#ff4245"></span>
+    <span class="dot" style="background:#ff9230"></span>
+    <span class="dot" style="background:#ffd600"></span>
+    <span class="dot" style="background:#30d158"></span>
+    <span class="dot" style="background:#00d2e0"></span>
+    <span class="dot" style="background:#0091ff"></span>
+    <span class="dot" style="background:#6d7cff"></span>
+    <span class="dot" style="background:#db34f2"></span>
+    <span class="dot" style="background:#ff375f"></span>
+  </div>
+</div>
+<script>
+  // Fit the fixed 1600 x 1000 stage into any viewport, top-left, for the screenshot.
+  const s = Math.min(innerWidth / 1600, innerHeight / 1000);
+  document.getElementById('stage').style.transform = `scale(${s})`;
+  document.title = `scale=${s}`;
+</script>
+</body>
+</html>

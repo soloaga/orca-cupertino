@@ -1,0 +1,61 @@
+{
+  "manifestVersion": 2,
+  "id": "cupertino",
+  "name": "Cupertino",
+  "version": "1.0.0",
+  "description": "True black and pure white, with macOS system colors. No light grays, AA contrast everywhere.",
+  "author": {
+    "name": "Luciano Soloaga",
+    "url": "https://github.com/soloaga"
+  },
+  "repository": "https://github.com/soloaga/orca-cupertino",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "cupertino-dark",
+        "title": "Cupertino Dark",
+        "path": "themes/dark.json"
+      },
+      {
+        "id": "cupertino-light",
+        "title": "Cupertino Light",
+        "path": "themes/light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "cupertino-dark",
+        "title": "Cupertino Dark",
+        "path": "terminal/dark.json"
+      },
+      {
+        "id": "cupertino-light",
+        "title": "Cupertino Light",
+        "path": "terminal/light.json"
+      }
+    ]
+  },
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "The word Cupertino in white on true black beside the same word in black on pure white, above a row of macOS system color dots"
+  },
+  "screenshots": [
+    {
+      "path": "images/dark.png",
+      "alt": "Cupertino Dark: a sidebar, tabs and a terminal on true black, with a blue selection",
+      "caption": "Cupertino Dark",
+      "theme": "dark"
+    },
+    {
+      "path": "images/light.png",
+      "alt": "Cupertino Light: a sidebar, tabs and a terminal on pure white, with a blue selection",
+      "caption": "Cupertino Light",
+      "theme": "light"
+    }
+  ]
+}

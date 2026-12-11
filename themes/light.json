@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "base": "light",
+  "tokens": {
+    "--background": "#ffffff",
+    "--foreground": "#000000",
+    "--editor-surface": "#ffffff",
+    "--card": "#ffffff",
+    "--card-foreground": "#000000",
+    "--popover": "#ffffff",
+    "--popover-foreground": "#000000",
+    "--primary": "#0088ff",
+    "--primary-foreground": "#ffffff",
+    "--secondary": "rgba(0,136,255,0.08)",
+    "--secondary-foreground": "#000000",
+    "--muted": "rgba(0,136,255,0.06)",
+    "--muted-foreground": "#6e6e73",
+    "--accent": "rgba(0,136,255,0.1)",
+    "--accent-foreground": "#000000",
+    "--border": "rgba(0,0,0,0.1)",
+    "--input": "rgba(0,0,0,0.14)",
+    "--ring": "#0088ff",
+    "--floating-border": "rgba(0,0,0,0.12)",
+    "--menu-separator": "rgba(0,0,0,0.1)",
+    "--chart-1": "#0088ff",
+    "--sidebar": "#ffffff",
+    "--sidebar-foreground": "#000000",
+    "--sidebar-primary": "#0088ff",
+    "--sidebar-primary-foreground": "#ffffff",
+    "--sidebar-accent": "rgba(0,136,255,0.12)",
+    "--sidebar-accent-foreground": "#000000",
+    "--sidebar-border": "rgba(0,0,0,0.08)",
+    "--sidebar-ring": "#0088ff",
+    "--worktree-sidebar": "#ffffff",
+    "--worktree-sidebar-foreground": "#000000",
+    "--worktree-sidebar-accent": "rgba(0,136,255,0.12)",
+    "--worktree-sidebar-accent-foreground": "#000000",
+    "--worktree-sidebar-border": "rgba(0,0,0,0.08)",
+    "--worktree-sidebar-ring": "#0088ff"
+  },
+  "tokenColors": [
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#6e6e73",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#d70015"
+      }
+    },
+    {
+      "scope": "string",
+      "settings": {
+        "foreground": "#b24600"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language"
+      ],
+      "settings": {
+        "foreground": "#8a5a00"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "support.type"
+      ],
+      "settings": {
+        "foreground": "#00739e"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#0059d6"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag",
+        "markup.heading"
+      ],
+      "settings": {
+        "foreground": "#9a2bb0"
+      }
+    }
+  ]
+}
